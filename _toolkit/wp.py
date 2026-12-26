@@ -327,6 +327,8 @@ def render(work, W, C, meta, audio, thumb_src):
         if v["source"] == "episode":
             rx = re.compile(r"\b" + word_re(c), re.I)
             parts = base.lower().split()
+            if len(parts) > 1:
+                parts += (c.get("in_ep") or "").lower().split()   # "piles on" -> highlight "piles" too
             toks = []
             for w, s, e in v["words"]:
                 kw = bool(rx.search(w)) or (len(parts) > 1 and w.lower().strip(",.!?") in parts)
