@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121F55">
+<meta name="description" content="Practise the 13 new words from Fun English Tales Episode 14 with the Thompson family&#x27;s own voices, real-life examples and a quick quiz.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Quiet Neighbors Word Practice · Fun English Tales">
+<meta property="og:description" content="Practise the 13 new words from Fun English Tales Episode 14 with the Thompson family&#x27;s own voices, real-life examples and a quick quiz.">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>The Quiet Neighbors Word Practice</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: navy story-band header, then one reading column of word cards (picture tile + word + episode line + real-life lines), quiz, comment call. */
+:root{
+  --navy:#1B2F7A; --navy-deep:#121F55; --sun:#FFD21F; --sun-soft:#FFF3C2; --red:#D7262E;
+  --bg:#FBF8EF; --card:#FFFFFF; --ink:#1A1E33; --ink-2:#4D5372; --line:#E6E0CD; --mark:#FFE58A;
+  --good:#1D7A47; --good-soft:#E3F4EA; --bad:#B42318; --bad-soft:#FDECEA;
+  --sp-narrator:#1B2F7A; --sp-grandpa:#8A4B12; --sp-mom:#1D7A47; --sp-mia:#7B2FA3; --sp-leo:#C25B00;
+  --display:"Fredoka","Nunito","Segoe UI",system-ui,sans-serif;
+  --body:"Nunito","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --navy:#9DB2FF; --navy-deep:#0E1640; --sun:#FFD84A; --sun-soft:#3A3315; --red:#FF7A7F;
+  --bg:#11131C; --card:#1A1D2A; --ink:#ECEEF7; --ink-2:#AAB0CC; --line:#2D3246; --mark:#6B5410;
+  --good:#5BD38F; --good-soft:#12301F; --bad:#FF8A80; --bad-soft:#3A1715;
+  --sp-narrator:#9DB2FF; --sp-grandpa:#E3A56A; --sp-mom:#5BD38F; --sp-mia:#D29BF2; --sp-leo:#FFA94D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --navy:#9DB2FF; --navy-deep:#0E1640; --sun:#FFD84A; --sun-soft:#3A3315; --red:#FF7A7F;
+  --bg:#11131C; --card:#1A1D2A; --ink:#ECEEF7; --ink-2:#AAB0CC; --line:#2D3246; --mark:#6B5410;
+  --good:#5BD38F; --good-soft:#12301F; --bad:#FF8A80; --bad-soft:#3A1715;
+  --sp-narrator:#9DB2FF; --sp-grandpa:#E3A56A; --sp-mom:#5BD38F; --sp-mia:#D29BF2; --sp-leo:#FFA94D; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3,h4{font-family:var(--display);font-weight:600;line-height:1.15;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+svg{width:18px;height:18px;fill:currentColor;flex:0 0 auto}
+
+/* header band (always navy, both themes) */
+.band{background:#121F55;color:#fff}
+.band .wrap{padding-block:18px 26px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#FFD21F;font-size:17px}
+.brand small{color:#C9D2F5;font-weight:600;font-size:14px}
+.eyebrow{margin:20px 0 6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#C9D2F5}
+.band h1{font-size:clamp(30px,6vw,46px);color:#FFD21F}
+.band h1 span{display:block;color:#fff;font-size:.55em;margin-top:6px}
+.band p{margin:12px 0 0;max-width:62ch;color:#E6EAFA}
+
+/* episode + how-to */
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:-14px}
+.ep{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit}
+.ep .thumb{position:relative;aspect-ratio:16/9;max-width:100%;background:#121F55}
+.ep img{width:100%;height:100%;object-fit:cover;display:block}
+.ep .yt{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:62px;height:44px;border-radius:12px;background:#E1251B;display:grid;place-items:center;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.ep .yt svg{width:24px;height:24px}
+.ep .cap{padding:12px 14px;font-weight:800;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.ep .cap span{color:var(--red);font-size:15px;white-space:nowrap}
+.how{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.how h2{font-size:20px;color:var(--navy);margin-bottom:8px}
+.how ol{margin:0;padding:0;list-style:none;display:grid;gap:10px;counter-reset:s}
+.how li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;counter-increment:s}
+.how li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--sun);color:#121F55;font-weight:800;display:grid;place-items:center;font-size:15px}
+.how b{color:var(--ink)}
+.how li{color:var(--ink-2)}
+
+/* index + progress */
+.index{margin:26px 0 8px}
+.index .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.index h2{font-size:22px;color:var(--navy)}
+.prog{font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.bar{height:10px;background:var(--line);border-radius:99px;margin:8px 0 12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--good);border-radius:99px;transition:width .3s}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:15px;font-weight:700;text-decoration:none;color:var(--navy);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 11px}
+.chip:hover{border-color:var(--navy)}
+.chip.ok{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.chip.ok::before{content:"✓ "}
+
+/* word card */
+.cards{display:grid;gap:16px;margin:18px 0 8px}
+.card{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;scroll-margin-top:16px}
+.card.ok{border-color:var(--good)}
+.pic{width:92px;height:92px;border-radius:18px;background:var(--sun-soft);display:grid;place-items:center;font-size:38px;line-height:1;letter-spacing:-4px}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.num{font-size:13px;font-weight:800;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.head h3{font-size:30px;color:var(--red)}
+.say{width:36px;height:36px;border-radius:50%;border:2px solid var(--navy);background:transparent;color:var(--navy);display:grid;place-items:center;cursor:pointer}
+.say.on{background:var(--navy);color:var(--card)}
+.pos{font-size:14px;font-style:italic;color:var(--ink-2)}
+.form{font-size:14px;color:var(--ink-2)}
+.form b{color:var(--ink)}
+.def{margin:6px 0 12px;font-size:18px;font-weight:600}
+.movie{background:var(--sun-soft);border-radius:12px;padding:12px 14px}
+.mhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px}
+.tag{font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2)}
+.spk{font-weight:800;color:#fff;border-radius:99px;padding:1px 10px}
+.spk{background:var(--navy)} .sp-narrator{background:var(--sp-narrator)} .sp-grandpa{background:var(--sp-grandpa)} .sp-mom{background:var(--sp-mom)}
+.sp-mia{background:var(--sp-mia)} .sp-leo{background:var(--sp-leo)} .sp-dad{background:var(--sp-grandpa)} .sp-grandma{background:var(--sp-mom)} .sp-buddy{background:var(--sp-leo)} .sp-zoe{background:var(--sp-mia)} .sp-marcus,.sp-jayden{background:var(--sp-narrator)} .sp-teacher,.sp-marcus-s-dad{background:var(--sp-grandpa)} .sp-marcus-s-mom{background:var(--sp-mom)}
+:root[data-theme="dark"] .spk{color:#11131C}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .spk{color:#11131C}}
+.scene{color:var(--ink-2)}
+.line{font-size:21px;font-weight:700;margin:8px 0 10px;line-height:1.45}
+.tk{border-radius:5px;transition:color .08s}
+.line.going .tk{color:var(--ink-2)}
+.line.going .tk.past,.line.going .tk.now{color:var(--ink)}
+.tk.kw,mark.hl{background:var(--mark);color:inherit;border-radius:5px;padding:0 3px;font-weight:800}
+.tk.now{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:4px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.play{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:16px;background:var(--navy);color:var(--card);border:2px solid var(--navy);border-radius:10px;padding:7px 14px;cursor:pointer}
+.play.ghost{background:transparent;color:var(--navy)}
+.play.on{background:var(--red);border-color:var(--red);color:#fff}
+.play.sm{width:36px;height:36px;padding:0;justify-content:center;border-radius:50%}
+.tip{font-size:14px;color:var(--ink-2)}
+.life{margin-top:14px}
+.life h4{font-size:17px;color:var(--navy);margin-bottom:6px}
+.life ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ex{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:start}
+.ex .en{margin:4px 0 2px;font-size:18px;font-weight:700}
+.ex .mean{margin:0;font-size:15px;color:var(--ink-2)}
+.ex .mean span{font-weight:800;color:var(--ink)}
+.done{display:inline-flex;gap:8px;align-items:center;margin-top:14px;font-weight:700;font-size:15px;color:var(--ink-2);cursor:pointer}
+.done input{width:20px;height:20px;accent-color:var(--good)}
+
+/* quiz */
+.quiz,.cta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:26px 0}
+.quiz h2,.cta h2{font-size:24px;color:var(--navy)}
+.quiz .sub,.cta p{color:var(--ink-2);margin:6px 0 14px}
+.qs{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:q}
+.qs li{counter-increment:q;border-top:1px solid var(--line);padding-top:12px}
+.qs .q{font-size:18px;font-weight:700;margin:0 0 8px}
+.qs .q::before{content:counter(q) ". ";color:var(--ink-2)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:2px solid var(--line);background:var(--bg);border-radius:10px;padding:6px 14px;font-weight:700;cursor:pointer}
+.opt:hover{border-color:var(--navy)}
+.opt.right{border-color:var(--good);background:var(--good-soft);color:var(--good)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.opt:disabled{cursor:default}
+.score{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px;font-weight:800;font-size:18px}
+.score .play{font-size:15px}
+.cta{background:#121F55;border-color:#121F55;color:#fff}
+.cta h2{color:#FFD21F}
+.cta p{color:#D9DEF5}
+.cta .tpl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.cta .tpl code{flex:1;min-width:0;font-family:var(--body);font-size:17px;font-weight:700;color:#fff;word-break:break-word}
+.cta .btns{display:flex;flex-wrap:wrap;gap:10px}
+.cta.mini{margin:20px 0 4px;padding:16px 18px}
+.cta.mini h2{font-size:20px}
+.cta.mini p{margin:4px 0 12px;font-size:16px}
+.cards .cta{margin:4px 0}
+.ipa{font-family:"Noto Sans","Segoe UI","Lucida Sans Unicode","DejaVu Sans",sans-serif;font-size:17px;color:var(--ink-2);letter-spacing:.01em}
+.cta a.btn,.cta button.btn{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;border-radius:10px;padding:9px 16px;border:2px solid #FFD21F;cursor:pointer}
+.cta a.btn{background:#FFD21F;color:#121F55}
+.cta button.btn{background:transparent;color:#FFD21F}
+.foot{color:var(--ink-2);font-size:14px;padding-block:8px 34px;text-align:center}
+
+@media (max-width:640px){
+  .top{grid-template-columns:minmax(0,1fr);margin-top:-10px}
+  .card{grid-template-columns:minmax(0,1fr);padding:16px}
+  .pic{width:64px;height:64px;font-size:28px;border-radius:14px}
+  .head h3{font-size:27px}
+  .line{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="brand"><svg viewBox="0 0 48 48" width="34" height="34" style="width:34px;height:34px" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#FFD21F"/><path d="M10 34c4-2 9-3 14-1 5-2 10-1 14 1V15c-4-2-9-3-14-1-5-2-10-1-14 1z" fill="#fff" stroke="#121F55" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 14v19" stroke="#121F55" stroke-width="2.4"/></svg>
+    <span>Fun English Tales<br><small>Learn English Through Real Family Stories</small></span></div>
+  <p class="eyebrow">Episode 14 · Slow English (A2) · 13 new words</p>
+  <h1>The Quiet Neighbors<span>Word Practice</span></h1>
+  <p>Hear each new word in the Thompson family's own voices, then learn to use it in your everyday life.</p>
+</div></header>
+
+<main class="wrap">
+  <div class="top">
+    <a class="ep" href="https://youtu.be/0rprN-JmhTo" target="_blank" rel="noopener">
+      <div class="thumb"><img src="img/thumb.jpg" alt="Episode 14: The Quiet Neighbors"><span class="yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></div>
+      <div class="cap">Watch Episode 14 first <span>Open on YouTube ↗</span></div>
+    </a>
+    <section class="how">
+      <h2>How to practise</h2>
+      <ol>
+        <li><span><b>Listen.</b> Press Listen to hear the line from the episode. Try Slow if it is fast.</span></li>
+        <li><span><b>Repeat.</b> Pause and say the line out loud, just like the character.</span></li>
+        <li><span><b>Use it.</b> Read the real-life examples, then write your own sentence in the YouTube comments.</span></li>
+      </ol>
+    </section>
+  </div>
+
+  <section class="cta mini" aria-label="Write a sentence in the comments"><h2>Use a word, share your sentence</h2><p>Learn a word below, then use it in a sentence about your own life and post it under the episode. We read them all!</p><div class="tpl"><code>My word is "_____": ______________________</code><button class="btn copy" type="button">Copy</button></div><div class="btns"><a class="btn" href="https://youtu.be/0rprN-JmhTo" target="_blank" rel="noopener">Comment on YouTube ↗</a></div></section>
+
+  <section class="index" aria-labelledby="idx">
+    <div class="row"><h2 id="idx">Today's words</h2><span class="prog" id="prog">0 / 13 practised</span></div>
+    <div class="bar"><i id="bar"></i></div>
+    <nav class="chips" aria-label="Jump to a word"><a class="chip" href="#w00" data-w="w00">storm</a><a class="chip" href="#w01" data-w="w01">blanket</a><a class="chip" href="#w02" data-w="w02">thunder</a><a class="chip" href="#w03" data-w="w03">power outage</a><a class="chip" href="#w04" data-w="w04">candle</a><a class="chip" href="#w05" data-w="w05">flashlight</a><a class="chip" href="#w06" data-w="w06">calm</a><a class="chip" href="#w07" data-w="w07">experience</a><a class="chip" href="#w08" data-w="w08">kind</a><a class="chip" href="#w09" data-w="w09">tidy</a><a class="chip" href="#w10" data-w="w10">neighbor</a><a class="chip" href="#w11" data-w="w11">grateful</a><a class="chip" href="#w12" data-w="w12">quiet</a></nav>
+  </section>
+
+  <div class="cards">
+<article class="card" id="w00">
+  <div class="pic" aria-hidden="true">⛈️🌬️</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">01</span>
+      <h3>storm</h3>
+      <button class="say" type="button" data-a="w00" aria-label="Hear the word storm">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/stɔːrm/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">Very bad weather with strong wind and heavy rain.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-dad">Dad</span><span class="scene">Scene 8</span></div>
+      <p class="line" data-line="m00"><span class="tk" data-s="0.04" data-e="0.12">The</span> <span class="tk" data-s="0.12" data-e="0.44">news</span> <span class="tk" data-s="0.44" data-e="0.76">says</span> <span class="tk" data-s="0.76" data-e="1.00">a</span> <span class="tk" data-s="1.00" data-e="1.24">big</span> <span class="tk kw" data-s="1.24" data-e="1.64">storm</span> <span class="tk" data-s="1.64" data-e="1.88">is</span> <span class="tk" data-s="1.88" data-e="2.28">coming</span> <span class="tk" data-s="2.28" data-e="3.52">tonight.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m00"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m00" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e00_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">We stay home when there is a <mark class="hl">storm</mark>.</p><p class="mean"><span>What it means:</span> The weather is very bad, so we do not go out.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e00_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">The <mark class="hl">storm</mark> broke a big tree in our street.</p><p class="mean"><span>What it means:</span> The strong wind made the tree fall.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w00" data-w="w00"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w01">
+  <div class="pic" aria-hidden="true">🛏️🧣</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">02</span>
+      <h3>blanket</h3>
+      <button class="say" type="button" data-a="w01" aria-label="Hear the word blanket">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈblæŋkɪt/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">A warm, soft cover you use on a bed or sofa.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 13</span></div>
+      <p class="line" data-line="m01"><span class="tk" data-s="0.04" data-e="0.76">Extra</span> <span class="tk" data-s="0.76" data-e="1.24">water,</span> <span class="tk" data-s="1.65" data-e="1.72">and</span> <span class="tk" data-s="1.72" data-e="1.88">a</span> <span class="tk" data-s="1.88" data-e="2.28">warm</span> <span class="tk kw" data-s="2.28" data-e="2.76">blanket</span> <span class="tk" data-s="2.76" data-e="2.92">for</span> <span class="tk" data-s="2.92" data-e="3.08">the</span> <span class="tk" data-s="3.08" data-e="3.48">living</span> <span class="tk" data-s="3.48" data-e="4.12">room.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m01"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m01" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e01_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I am cold. Can I have a <mark class="hl">blanket</mark>?</p><p class="mean"><span>What it means:</span> I want a soft cover to keep me warm.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e01_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">The baby sleeps under a soft blue <mark class="hl">blanket</mark>.</p><p class="mean"><span>What it means:</span> A warm cover is on the baby.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w01" data-w="w01"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w02">
+  <div class="pic" aria-hidden="true">⚡👂</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">03</span>
+      <h3>thunder</h3>
+      <button class="say" type="button" data-a="w02" aria-label="Hear the word thunder">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈθʌndər/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">The loud sound after lightning.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 27</span></div>
+      <p class="line" data-line="m02"><span class="tk kw" data-s="0.04" data-e="0.37">Thunder</span> <span class="tk" data-s="0.37" data-e="0.69">means</span> <span class="tk" data-s="0.69" data-e="0.85">the</span> <span class="tk" data-s="0.85" data-e="1.25">loud</span> <span class="tk" data-s="1.25" data-e="1.65">sound</span> <span class="tk" data-s="1.65" data-e="1.97">after</span> <span class="tk" data-s="1.97" data-e="2.48">lightning.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m02"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m02" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e02_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">My cat hides when she hears <mark class="hl">thunder</mark>.</p><p class="mean"><span>What it means:</span> The loud sound in the sky scares my cat.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e02_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">The <mark class="hl">thunder</mark> was so loud that I woke up.</p><p class="mean"><span>What it means:</span> A big noise from the sky stopped my sleep.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w02" data-w="w02"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w03">
+  <div class="pic" aria-hidden="true">🔌🌃</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">04</span>
+      <h3>power outage</h3>
+      <button class="say" type="button" data-a="w03" aria-label="Hear the word power outage">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈpaʊər ˌaʊtɪdʒ/</span>
+      <span class="pos">noun</span><span class="form">in the episode: <b>power outages</b></span>
+    </header>
+    <p class="def">A time when the electricity stops working.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-reporter">Reporter</span><span class="scene">Scene 29</span></div>
+      <p class="line" data-line="m03"><span class="tk" data-s="0.04" data-e="1.04">Residents</span> <span class="tk" data-s="1.04" data-e="1.28">should</span> <span class="tk" data-s="1.28" data-e="1.36">be</span> <span class="tk" data-s="1.36" data-e="1.84">prepared</span> <span class="tk" data-s="1.84" data-e="2.00">for</span> <span class="tk" data-s="2.00" data-e="2.40">possible</span> <span class="tk kw" data-s="2.40" data-e="2.72">power</span> <span class="tk kw" data-s="2.72" data-e="3.36">outages</span> <span class="tk" data-s="3.36" data-e="4.60">tonight.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m03"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m03" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e03_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">We could not cook because of a <mark class="hl">power outage</mark>.</p><p class="mean"><span>What it means:</span> There was no electricity, so the stove did not work.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e03_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">The <mark class="hl">power outage</mark> lasted for two hours.</p><p class="mean"><span>What it means:</span> We had no electricity for two hours.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w03" data-w="w03"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w04">
+  <div class="pic" aria-hidden="true">🕯️🔥</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">05</span>
+      <h3>candle</h3>
+      <button class="say" type="button" data-a="w04" aria-label="Hear the word candle">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈkændəl/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">A stick of wax with fire on top for light.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 36</span></div>
+      <p class="line" data-line="m04"><span class="tk" data-s="0.04" data-e="0.70">A</span> <span class="tk kw" data-s="0.70" data-e="1.18">candle</span> <span class="tk" data-s="1.18" data-e="1.42">is</span> <span class="tk" data-s="1.42" data-e="1.50">a</span> <span class="tk" data-s="1.50" data-e="1.74">stick</span> <span class="tk" data-s="1.74" data-e="1.90">of</span> <span class="tk" data-s="1.90" data-e="2.30">wax</span> <span class="tk" data-s="2.30" data-e="2.54">with</span> <span class="tk" data-s="2.54" data-e="2.86">fire</span> <span class="tk" data-s="2.86" data-e="3.10">on</span> <span class="tk" data-s="3.10" data-e="3.34">top</span> <span class="tk" data-s="3.34" data-e="3.66">for</span> <span class="tk" data-s="3.66" data-e="3.95">light.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m04"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m04" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e04_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">She put a <mark class="hl">candle</mark> on the birthday cake.</p><p class="mean"><span>What it means:</span> There is a small stick of wax with fire on the cake.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e04_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">Please blow out the <mark class="hl">candle</mark> before you go to bed.</p><p class="mean"><span>What it means:</span> Stop the small fire before you sleep.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w04" data-w="w04"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w05">
+  <div class="pic" aria-hidden="true">🔦🌙</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">06</span>
+      <h3>flashlight</h3>
+      <button class="say" type="button" data-a="w05" aria-label="Hear the word flashlight">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈflæʃlaɪt/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">A small light you hold in your hand.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 51</span></div>
+      <p class="line" data-line="m05"><span class="tk" data-s="0.04" data-e="0.44">Let&#x27;s</span> <span class="tk" data-s="0.36" data-e="0.52">get</span> <span class="tk" data-s="0.52" data-e="0.68">the</span> <span class="tk kw" data-s="0.68" data-e="1.44">flashlight.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m05"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m05" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e05_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">Take a <mark class="hl">flashlight</mark> when you go camping.</p><p class="mean"><span>What it means:</span> Bring a small light you can hold in your hand.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e05_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I used my <mark class="hl">flashlight</mark> to find the keys under the car.</p><p class="mean"><span>What it means:</span> I used a small light to look in a dark place.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w05" data-w="w05"> I can use this word</label>
+  </div>
+</article>
+<section class="cta mini" aria-label="Write a sentence in the comments"><h2>Halfway there! Try one word now</h2><p>Pick a word you just practised and write your own sentence in the YouTube comments.</p><div class="tpl"><code>My word is "_____": ______________________</code><button class="btn copy" type="button">Copy</button></div><div class="btns"><a class="btn" href="https://youtu.be/0rprN-JmhTo" target="_blank" rel="noopener">Comment on YouTube ↗</a></div></section>
+<article class="card" id="w06">
+  <div class="pic" aria-hidden="true">😌🌊</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">07</span>
+      <h3>calm</h3>
+      <button class="say" type="button" data-a="w06" aria-label="Hear the word calm">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/kɑːm/</span>
+      <span class="pos">adjective</span>
+    </header>
+    <p class="def">Quiet and relaxed, not worried.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 56</span></div>
+      <p class="line" data-line="m06"><span class="tk kw" data-s="0.04" data-e="0.96">Calm</span> <span class="tk" data-s="0.96" data-e="1.28">means</span> <span class="tk" data-s="1.28" data-e="1.92">quiet</span> <span class="tk" data-s="1.92" data-e="2.16">and</span> <span class="tk" data-s="2.16" data-e="2.88">relaxed,</span> <span class="tk" data-s="3.20" data-e="3.44">not</span> <span class="tk" data-s="3.44" data-e="4.66">worried.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m06"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m06" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e06_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">The nurse was <mark class="hl">calm</mark> and helped everyone.</p><p class="mean"><span>What it means:</span> The nurse was not worried or afraid.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e06_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I listen to slow music to feel <mark class="hl">calm</mark>.</p><p class="mean"><span>What it means:</span> Slow music helps me relax.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w06" data-w="w06"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w07">
+  <div class="pic" aria-hidden="true">🧓🛠️</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">08</span>
+      <h3>experience</h3>
+      <button class="say" type="button" data-a="w07" aria-label="Hear the word experience">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ɪkˈspɪriəns/</span>
+      <span class="pos">noun</span>
+    </header>
+    <p class="def">Knowing something because you&#x27;ve done it before.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mr-garcia">Mr. Garcia</span><span class="scene">Scene 66</span></div>
+      <p class="line" data-line="m07"><span class="tk kw" data-s="0.04" data-e="1.12">Experience</span> <span class="tk" data-s="1.12" data-e="1.52">means</span> <span class="tk" data-s="1.52" data-e="2.08">knowing</span> <span class="tk" data-s="2.08" data-e="2.40">something</span> <span class="tk" data-s="2.72" data-e="2.96">because</span> <span class="tk" data-s="2.96" data-e="3.52">you&#x27;ve</span> <span class="tk" data-s="3.52" data-e="3.68">done</span> <span class="tk" data-s="3.68" data-e="3.92">it</span> <span class="tk" data-s="4.16" data-e="4.92">before.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m07"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m07" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e07_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">My boss has a lot of <mark class="hl">experience</mark> with computers.</p><p class="mean"><span>What it means:</span> My boss has worked with computers many times before.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e07_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">You do not need <mark class="hl">experience</mark> for this job.</p><p class="mean"><span>What it means:</span> It is okay if you have never done this work before.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w07" data-w="w07"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w08">
+  <div class="pic" aria-hidden="true">🤝💛</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">09</span>
+      <h3>kind</h3>
+      <button class="say" type="button" data-a="w08" aria-label="Hear the word kind">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/kaɪnd/</span>
+      <span class="pos">adjective</span>
+    </header>
+    <p class="def">Nice and helpful to other people.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 84</span></div>
+      <p class="line" data-line="m08"><span class="tk" data-s="0.04" data-e="0.22">What</span> <span class="tk kw" data-s="0.38" data-e="0.70">kind</span> <span class="tk" data-s="0.94" data-e="1.26">people.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m08"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m08" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e08_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">A <mark class="hl">kind</mark> man helped me carry my bags.</p><p class="mean"><span>What it means:</span> A nice man helped me.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e08_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">It was <mark class="hl">kind</mark> of you to call me.</p><p class="mean"><span>What it means:</span> You were nice to call me. Thank you.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w08" data-w="w08"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w09">
+  <div class="pic" aria-hidden="true">🧹✨</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">10</span>
+      <h3>tidy</h3>
+      <button class="say" type="button" data-a="w09" aria-label="Hear the word tidy">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈtaɪdi/</span>
+      <span class="pos">verb</span>
+    </header>
+    <p class="def">To clean and make things neat again.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-dad">Dad</span><span class="scene">Scene 91</span></div>
+      <p class="line" data-line="m09"><span class="tk kw" data-s="0.04" data-e="0.62">Tidy</span> <span class="tk" data-s="0.62" data-e="0.94">means</span> <span class="tk" data-s="0.94" data-e="1.18">to</span> <span class="tk" data-s="1.18" data-e="1.98">clean</span> <span class="tk" data-s="2.25" data-e="2.30">and</span> <span class="tk" data-s="2.46" data-e="2.70">make</span> <span class="tk" data-s="2.70" data-e="2.94">things</span> <span class="tk" data-s="2.94" data-e="3.50">neat</span> <span class="tk" data-s="3.50" data-e="3.68">again.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m09"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m09" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e09_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I <mark class="hl">tidy</mark> my room every Saturday.</p><p class="mean"><span>What it means:</span> Every Saturday, I clean my room and put things in place.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e09_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">Please <mark class="hl">tidy</mark> the kitchen after dinner.</p><p class="mean"><span>What it means:</span> Clean the kitchen and put everything back.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w09" data-w="w09"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w10">
+  <div class="pic" aria-hidden="true">🏡👋</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">11</span>
+      <h3>neighbor</h3>
+      <button class="say" type="button" data-a="w10" aria-label="Hear the word neighbor">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈneɪbər/</span>
+      <span class="pos">noun</span><span class="form">in the episode: <b>neighbors</b></span>
+    </header>
+    <p class="def">A person who lives near your home.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mrs-garcia">Mrs. Garcia</span><span class="scene">Scene 101</span></div>
+      <p class="line" data-line="m10"><span class="tk" data-s="0.04" data-e="0.44">That&#x27;s</span> <span class="tk" data-s="0.36" data-e="0.52">just</span> <span class="tk" data-s="0.52" data-e="0.76">what</span> <span class="tk kw" data-s="0.76" data-e="1.40">neighbors</span> <span class="tk" data-s="1.72" data-e="2.04">do.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m10"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m10" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e10_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">Our new <mark class="hl">neighbor</mark> is very friendly.</p><p class="mean"><span>What it means:</span> The new person who lives near us is very nice.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e10_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I asked my <mark class="hl">neighbor</mark> to water my plants.</p><p class="mean"><span>What it means:</span> The person next door gives water to my plants when I am away.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w10" data-w="w10"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w11">
+  <div class="pic" aria-hidden="true">🙏💐</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">12</span>
+      <h3>grateful</h3>
+      <button class="say" type="button" data-a="w11" aria-label="Hear the word grateful">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈɡreɪtfəl/</span>
+      <span class="pos">adjective</span>
+    </header>
+    <p class="def">Feeling thankful for something good.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-dad">Dad</span><span class="scene">Scene 110</span></div>
+      <p class="line" data-line="m11"><span class="tk" data-s="0.04" data-e="0.26">I&#x27;m</span> <span class="tk" data-s="0.18" data-e="0.42">really</span> <span class="tk kw" data-s="0.42" data-e="0.82">grateful</span> <span class="tk" data-s="0.82" data-e="0.98">we</span> <span class="tk" data-s="0.98" data-e="1.14">have</span> <span class="tk" data-s="1.14" data-e="1.78">neighbors</span> <span class="tk" data-s="1.78" data-e="2.10">like</span> <span class="tk" data-s="2.72" data-e="3.23">that.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m11"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m11" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e11_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">I am <mark class="hl">grateful</mark> for your help.</p><p class="mean"><span>What it means:</span> I want to say thank you because you helped me.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e11_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">She is <mark class="hl">grateful</mark> to her teacher.</p><p class="mean"><span>What it means:</span> She feels thankful because her teacher helped her.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w11" data-w="w11"> I can use this word</label>
+  </div>
+</article>
+<article class="card" id="w12">
+  <div class="pic" aria-hidden="true">🤫📚</div>
+  <div class="body">
+    <header class="head">
+      <span class="num">13</span>
+      <h3>quiet</h3>
+      <button class="say" type="button" data-a="w12" aria-label="Hear the word quiet">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></svg></button>
+      <span class="ipa">/ˈkwaɪət/</span>
+      <span class="pos">adjective</span>
+    </header>
+    <p class="def">Not talking much, or making little noise.</p>
+    <section class="movie">
+      <div class="mhead"><span class="tag">From the episode</span><span class="spk sp-mom">Mom</span><span class="scene">Scene 111</span></div>
+      <p class="line" data-line="m12"><span class="tk kw" data-s="0.04" data-e="1.73">Quiet</span> <span class="tk" data-s="1.73" data-e="2.05">people</span> <span class="tk" data-s="2.05" data-e="2.45">often</span> <span class="tk" data-s="2.45" data-e="2.69">show</span> <span class="tk" data-s="2.69" data-e="2.93">they</span> <span class="tk" data-s="2.93" data-e="3.33">care</span> <span class="tk" data-s="3.33" data-e="3.65">through</span> <span class="tk" data-s="3.65" data-e="3.97">what</span> <span class="tk" data-s="3.97" data-e="4.29">they</span> <span class="tk" data-s="4.61" data-e="4.93">do,</span> <span class="tk" data-s="5.57" data-e="5.89">not</span> <span class="tk" data-s="5.89" data-e="6.21">just</span> <span class="tk" data-s="6.21" data-e="6.53">what</span> <span class="tk" data-s="6.53" data-e="6.85">they</span> <span class="tk" data-s="6.85" data-e="7.61">say.</span></p>
+      <div class="ctl">
+        <button class="play" type="button" data-a="m12"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Listen</button>
+        <button class="play ghost" type="button" data-a="m12" data-rate="0.75"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Slow</button>
+        <span class="tip">Then pause and say it out loud.</span>
+      </div>
+    </section>
+    <section class="life">
+      <h4>Use it in real life</h4>
+      <ul><li class="ex"><button class="play sm" type="button" data-a="e12_0" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">My brother is <mark class="hl">quiet</mark>, but he is very funny.</p><p class="mean"><span>What it means:</span> My brother does not talk a lot, but he makes us laugh.</p></div></li><li class="ex"><button class="play sm" type="button" data-a="e12_1" aria-label="Listen to this sentence"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><div><p class="en">Please be <mark class="hl">quiet</mark> in the library.</p><p class="mean"><span>What it means:</span> Do not make noise in the library.</p></div></li></ul>
+    </section>
+    <label class="done"><input type="checkbox" id="done-w12" data-w="w12"> I can use this word</label>
+  </div>
+</article></div>
+
+  <section class="quiz" aria-labelledby="qz">
+    <h2 id="qz">Quick check</h2>
+    <p class="sub">Choose the word that fits each sentence.</p>
+    <ol class="qs" id="qs"></ol>
+    <div class="score"><span id="score"></span><button class="play" type="button" id="newq">New questions</button></div>
+  </section>
+
+  <section class="cta" aria-label="Write a sentence in the comments"><h2>Your turn: write a sentence</h2><p>Pick one word from today and use it in a sentence about your own life. Post it in the comments under the episode. We read them all!</p><div class="tpl"><code>My word is "_____": ______________________</code><button class="btn copy" type="button">Copy</button></div><div class="btns"><a class="btn" href="https://youtu.be/0rprN-JmhTo" target="_blank" rel="noopener">Comment on YouTube ↗</a></div></section>
+  <p class="foot"><a href="../" style="color:inherit;font-weight:800">← All episodes</a><br>Fun English Tales · Episode 14 · The Quiet Neighbors</p>
+</main>
+
+<script>
+const AUD={"w00": "audio/w00.json", "m00": "audio/w00.json", "e00_0": "audio/w00.json", "e00_1": "audio/w00.json", "w01": "audio/w01.json", "m01": "audio/w01.json", "e01_0": "audio/w01.json", "e01_1": "audio/w01.json", "w02": "audio/w02.json", "m02": "audio/w02.json", "e02_0": "audio/w02.json", "e02_1": "audio/w02.json", "w03": "audio/w03.json", "m03": "audio/w03.json", "e03_0": "audio/w03.json", "e03_1": "audio/w03.json", "w04": "audio/w04.json", "m04": "audio/w04.json", "e04_0": "audio/w04.json", "e04_1": "audio/w04.json", "w05": "audio/w05.json", "m05": "audio/w05.json", "e05_0": "audio/w05.json", "e05_1": "audio/w05.json", "w06": "audio/w06.json", "m06": "audio/w06.json", "e06_0": "audio/w06.json", "e06_1": "audio/w06.json", "w07": "audio/w07.json", "m07": "audio/w07.json", "e07_0": "audio/w07.json", "e07_1": "audio/w07.json", "w08": "audio/w08.json", "m08": "audio/w08.json", "e08_0": "audio/w08.json", "e08_1": "audio/w08.json", "w09": "audio/w09.json", "m09": "audio/w09.json", "e09_0": "audio/w09.json", "e09_1": "audio/w09.json", "w10": "audio/w10.json", "m10": "audio/w10.json", "e10_0": "audio/w10.json", "e10_1": "audio/w10.json", "w11": "audio/w11.json", "m11": "audio/w11.json", "e11_0": "audio/w11.json", "e11_1": "audio/w11.json", "w12": "audio/w12.json", "m12": "audio/w12.json", "e12_0": "audio/w12.json", "e12_1": "audio/w12.json"};
+const QUIZ=[{"q": "We stay home when there is a _____.", "a": "storm", "w": 0}, {"q": "The _____ broke a big tree in our street.", "a": "storm", "w": 0}, {"q": "I am cold. Can I have a _____?", "a": "blanket", "w": 1}, {"q": "The baby sleeps under a soft blue _____.", "a": "blanket", "w": 1}, {"q": "My cat hides when she hears _____.", "a": "thunder", "w": 2}, {"q": "The _____ was so loud that I woke up.", "a": "thunder", "w": 2}, {"q": "We could not cook because of a _____.", "a": "power outage", "w": 3}, {"q": "The _____ lasted for two hours.", "a": "power outage", "w": 3}, {"q": "She put a _____ on the birthday cake.", "a": "candle", "w": 4}, {"q": "Please blow out the _____ before you go to bed.", "a": "candle", "w": 4}, {"q": "Take a _____ when you go camping.", "a": "flashlight", "w": 5}, {"q": "I used my _____ to find the keys under the car.", "a": "flashlight", "w": 5}, {"q": "The nurse was _____ and helped everyone.", "a": "calm", "w": 6}, {"q": "I listen to slow music to feel _____.", "a": "calm", "w": 6}, {"q": "My boss has a lot of _____ with computers.", "a": "experience", "w": 7}, {"q": "You do not need _____ for this job.", "a": "experience", "w": 7}, {"q": "A _____ man helped me carry my bags.", "a": "kind", "w": 8}, {"q": "It was _____ of you to call me.", "a": "kind", "w": 8}, {"q": "I _____ my room every Saturday.", "a": "tidy", "w": 9}, {"q": "Please _____ the kitchen after dinner.", "a": "tidy", "w": 9}, {"q": "Our new _____ is very friendly.", "a": "neighbor", "w": 10}, {"q": "I asked my _____ to water my plants.", "a": "neighbor", "w": 10}, {"q": "I am _____ for your help.", "a": "grateful", "w": 11}, {"q": "She is _____ to her teacher.", "a": "grateful", "w": 11}, {"q": "My brother is _____, but he is very funny.", "a": "quiet", "w": 12}, {"q": "Please be _____ in the library.", "a": "quiet", "w": 12}];
+const A=new Audio();A.preload='auto';A.setAttribute('playsinline','');
+/* audio as Blob URLs: reliable on iPhone/iPad Safari and Android Chrome */
+const BLOB={};function blobUrl(k){if(/\.mp3$/.test(AUD[k]))return AUD[k];if(!BLOB[k]){const bin=atob(AUD[k]),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);BLOB[k]=URL.createObjectURL(new Blob([u],{type:'audio/mpeg'}));}return BLOB[k];}
+let curBtn=null,curLine=null,raf=0;
+function stopAll(){A.pause();if(curBtn)curBtn.classList.remove('on');if(curLine){curLine.classList.remove('going');curLine.querySelectorAll('.tk').forEach(t=>t.classList.remove('now','past'));}curBtn=null;curLine=null;cancelAnimationFrame(raf);}
+function tick(){if(!curLine)return;const t=A.currentTime;curLine.querySelectorAll('.tk').forEach(el=>{const s=+el.dataset.s,e=+el.dataset.e;el.classList.toggle('now',t>=s&&t<e);el.classList.toggle('past',t>=e);});raf=requestAnimationFrame(tick);}
+/* website mode: each word's audio sits in one small file, fetched ahead of time */
+const PACK={},PACKP={};
+function needsPack(k){return /\.json$/.test(AUD[k]||'');}
+function loadPack(u){if(!PACKP[u])PACKP[u]=fetch(u).then(r=>r.json()).then(d=>{Object.assign(PACK,d);return d;});return PACKP[u];}
+function srcFor(k){if(needsPack(k)){if(!PACK[k])return null;const bin=atob(PACK[k]),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return BLOB[k]||(BLOB[k]=URL.createObjectURL(new Blob([u],{type:'audio/mpeg'})));}return blobUrl(k);}
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){const b=en.target.querySelector('[data-a]');if(b&&needsPack(b.dataset.a))loadPack(AUD[b.dataset.a]);io.unobserve(en.target);}}),{rootMargin:'600px'});document.querySelectorAll('.card').forEach(c=>io.observe(c));}
+const SILENT='data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjU4LjI5LjEwMAAAAAAAAAAAAAAA//tQxAADB8AhSmxhIIEVCSiJrDCQBTcu3UrAIwUdkRgQbFAZC1CQEwTJ9mjRvBA4UOLD8nKVOWfh+UlK3z/177OXrfOdKl7pyn3Xf//WreyTRUoAWgBgkOAGbZHBgG1OF6zM82DWbZaUmMBptgQhGjsyYqc9ae9XFz280948NMBWInljyzsNRFLPWdnZGWrddDsjK1unuSrVN9jJsK8KuQtQCtMBjCEtImISdNKJOopIpBFpNSMbIHCSRpRR5iakjTiyzLhchUUBwCgyKiweBv/7UsQbg8isVNoMPMjAAAA0gAAABEVFGmgqK////9bP/6XCykxBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq';
+function startPlay(b,k,rate){
+  const src=srcFor(k);
+  if(!src){A.src=SILENT;A.play().catch(()=>{});loadPack(AUD[k]).then(()=>{if(curBtn===b)startPlay(b,k,rate);}).catch(()=>stopAll());return;}
+  A.src=src;A.load();A.playbackRate=rate;A.defaultPlaybackRate=rate;
+  A.play().then(()=>{A.playbackRate=rate;raf=requestAnimationFrame(tick);}).catch(()=>stopAll());
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(!b)return;
+  const same=curBtn===b&&!A.paused;stopAll();if(same)return;
+  const k=b.dataset.a,rate=+(b.dataset.rate||1);
+  curBtn=b;b.classList.add('on');
+  const ln=document.querySelector('[data-line="'+k+'"]');
+  if(ln&&ln.querySelector('.tk')){curLine=ln;ln.classList.add('going');}
+  startPlay(b,k,rate);
+});
+A.addEventListener('ended',()=>{if(A.src!==SILENT)stopAll();});
+
+/* practised words (per-viewer convenience only) */
+const N=document.querySelectorAll('.card').length;
+let done={};try{done=JSON.parse(localStorage.getItem('fet-done-14')||'{}')}catch(e){}
+function paint(){let c=0;document.querySelectorAll('.done input').forEach(i=>{const w=i.dataset.w,on=!!done[w];i.checked=on;if(on)c++;
+  document.getElementById(w).classList.toggle('ok',on);const ch=document.querySelector('.chip[data-w="'+w+'"]');if(ch)ch.classList.toggle('ok',on);});
+  document.getElementById('prog').textContent=c+' / '+N+' practised';document.getElementById('bar').style.width=(c/N*100)+'%';}
+document.addEventListener('change',e=>{const i=e.target.closest('.done input');if(!i)return;done[i.dataset.w]=i.checked;
+  try{localStorage.setItem('fet-done-14',JSON.stringify(done))}catch(e){}paint();});
+paint();
+
+/* quiz */
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let right=0,answered=0,total=0;
+function makeQuiz(){
+  const used=new Set(),pick=[];
+  for(const q of shuffle(QUIZ)){if(used.has(q.w))continue;used.add(q.w);pick.push(q);if(pick.length===10)break;}
+  total=pick.length;right=0;answered=0;
+  document.getElementById('qs').innerHTML=pick.map((q,n)=>{
+    const others=shuffle([...new Set(QUIZ.filter(x=>x.w!==q.w).map(x=>x.a.toLowerCase()))]).filter(x=>x!==q.a.toLowerCase()).slice(0,3);
+    const opts=shuffle([q.a.toLowerCase(),...others]);
+    return '<li><p class="q">'+esc(q.q)+'</p><div class="opts" data-ans="'+esc(q.a.toLowerCase())+'">'+opts.map(o=>'<button class="opt" type="button">'+esc(o)+'</button>').join('')+'</div></li>';}).join('');
+  score();}
+function score(){document.getElementById('score').textContent=answered?('Score: '+right+' / '+total+(answered===total?(right===total?' · Perfect!':right>=7?' · Great job!':' · Try the words again, then New questions.'):'')):'Score: 0 / '+total;}
+document.getElementById('qs').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const box=b.parentElement;if(box.dataset.done)return;
+  box.dataset.done=1;answered++;const ok=b.textContent===box.dataset.ans;if(ok)right++;
+  box.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(o.textContent===box.dataset.ans)o.classList.add('right');});if(!ok)b.classList.add('wrong');score();});
+document.getElementById('newq').onclick=makeQuiz;makeQuiz();
+
+/* copy comment template (every "Your turn" box) */
+document.addEventListener('click',e=>{const btn=e.target.closest('.cta .copy');if(!btn)return;
+  const code=btn.parentElement.querySelector('code'),t=code.textContent;
+  const sel=()=>{const r=document.createRange();r.selectNodeContents(code);const s=getSelection();s.removeAllRanges();s.addRange(r);};
+  const ok=()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1600);};
+  try{navigator.clipboard.writeText(t).then(ok,sel);}catch(err){sel();}});
+</script>
+
+</body>
+</html>
